@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background:#1e1e2f; color:#fff; margin:0; padding:0; }
+header { background:#2c2c44; padding:20px; text-align:center; }
+h1 { margin:0; font-size:2rem; }
+.subjects { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:15px; padding:20px;}
+.subject-box { background:#2e2e4a; padding:20px; border-radius:10px; text-align:center; cursor:pointer; transition:0.2s;}
+.subject-box:hover { background:#3b3b5c; transform:translateY(-5px);}
+.exercise-list { max-width:800px; margin:20px auto; padding:0 20px;}
+.exercise { background:#2b2b42; padding:15px; margin-bottom:10px; border-radius:8px; }
+.exercise img { max-width:100%; margin-top:10px; border-radius:5px;}
+.add-exercise { display:none; max-width:800px; margin:20px auto; background:#2b2b42; padding:20px; border-radius:10px;}
+input, textarea, button { width:100%; padding:8px; margin:5px 0; border-radius:5px; border:none; }
+button { background:#4a90e2; color:white; cursor:pointer;}
+button:hover{ background:#357ab8;}
